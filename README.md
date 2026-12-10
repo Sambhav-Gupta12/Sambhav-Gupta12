@@ -1,4 +1,4 @@
-# Hi, I'm Sambhav Gupta 👋
+# Hi, I'm Sambhav Gupta <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px" />
 
 ### Full-Stack Developer | Exploring AI Engineering
 
