@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi, I'm Sambhav Gupta 👋
 
-<!--
-**Sambhav-Gupta12/Sambhav-Gupta12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Full-Stack Developer | Exploring AI Engineering
 
-Here are some ideas to get you started:
+I'm a Computer Science undergraduate at JSSATE Noida, passionate about building full-stack applications and exploring the intersection of software development and AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Currently working on full-stack projects and AI-powered applications.
+- 🌱 Learning Generative AI, backend development, and Data Structures & Algorithms.
+- 🏆 SIH 2026 Selected Participant
+- 👨‍💻 Contributor at GDG JSSATE Noida
+- 💡 Interested in Full-Stack Development and AI Engineering.
+
+### 🛠️ Tech Stack
+
+**Languages:** JavaScript, Java, Python, C++
+
+**Frontend:** React.js, HTML, CSS, Tailwind CSS
+
+**Backend:** Node.js, Express.js, REST APIs
+
+**Databases:** MongoDB, PostgreSQL, MySQL
+
+**ORM:** Prisma, Mongoose
+
+**Tools:** Git, GitHub, Postman, VS Code
+
+### 🚀 Featured Projects
+
+- **SpendWise** – Full-stack expense tracking platform.
+- **Nivaran** – AI-powered solution developed for SIH 2026.
+- **Certified Pro** – Certificate generation and verification platform.
+
+### 🌐 Connect With Me
+
+- Portfolio: https://portfolio-sambhav-nine.vercel.app/
+- GitHub: https://github.com/Sambhav-Gupta12
+- LinkedIn: [Your LinkedIn Profile URL]
+
+---
+
+⭐ Thanks for visiting my profile!
