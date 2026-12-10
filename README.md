@@ -5,9 +5,9 @@
 I'm a Computer Science undergraduate at JSSATE Noida, passionate about building full-stack applications and exploring the intersection of software development and AI.
 
 - 🔭 Building full-stack applications and AI-powered projects.
-- 🌱 Exploring Generative AI, backend development and Data Structures & Algorithms.
+- 🌱 Exploring Generative AI, backend development and System Design.
 - 🏆 SIH 2026 Selected Participant
-- 👨‍💻 Web Development Contributor at GDG JSSATE Noida
+- 👨‍💻 Web Developer at GDG JSSATE Noida
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sambhav-gupta-494347369/" target="_blank">
