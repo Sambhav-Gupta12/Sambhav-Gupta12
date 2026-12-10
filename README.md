@@ -9,9 +9,20 @@ I'm a Computer Science undergraduate at JSSATE Noida, passionate about building 
 - 🏆 SIH 2026 Selected Participant
 - 👨‍💻 Web Development Contributor at GDG JSSATE Noida
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/sambhav-gupta-494347369/](https://www.linkedin.com/in/sambhav-gupta-494347369/)" target="\_blank">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://github.com/Sambhav-Gupta12](https://github.com/Sambhav-Gupta12)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://portfolio-sambhav-nine.vercel.app/](https://portfolio-sambhav-nine.vercel.app/)">     \<img src="[https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-222222?style=for-the-badge\&logo=vercel\&logoColor=white)" />   \</a>   \<a href="mailto\:sambhavgupt12\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
-
----
+<p align="center">
+  <a href="https://www.linkedin.com/in/sambhav-gupta-494347369/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/Sambhav-Gupta12">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://portfolio-sambhav-nine.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+  <a href="mailto:sambhavgupt12@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
 ## 🛠️ Tech Stack
 
