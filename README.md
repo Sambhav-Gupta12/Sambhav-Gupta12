@@ -82,34 +82,14 @@ I'm a Computer Science undergraduate at JSSATE Noida, passionate about building 
 
 ## 🚀 Featured Projects
 
-💸 SpendWise
+- SpendWise – Full-stack expense tracking platform.
+- Nivaran – AI-powered solution developed for SIH 2026.
+- Certified Pro – Certificate generation and verification platform.
 
-A full-stack expense tracking platform to manage expenses, budgets and financial activity.
-
-React, Tailwind CSS, Node.js, Express.js and MongoDB.
-
-Authentication, expense management and budget tracking.
-
-Live Demo
-
-🛡️ Nivaran
-
-An AI-powered solution developed for Smart India Hackathon 2026.
-
-Selected in the internal SIH selection process.
-
-Backend development and AI-powered image validation.
-
-🎓 Certified Pro
-
-A certificate generation and verification platform developed for GDG JSSATE Noida.
-
-Automated certificate generation.
-
-Attendance-based eligibility and certificate verification.
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sambhav-Gupta12&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sambhav-Gupta12&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=Sambhav-Gupta12&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Sambhav-Gupta12&layout=compact&theme=tokyonight&hide_border=true" height="165" />
 </p>
+
