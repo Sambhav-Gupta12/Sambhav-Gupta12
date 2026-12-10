@@ -28,7 +28,6 @@ I'm a Computer Science undergraduate at JSSATE Noida, passionate about building 
 
 ### Languages
 <p>
-  <img src="https://img.shields.io/badge/Java-007396?style=flat&logo=openjdk&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
@@ -42,7 +41,6 @@ I'm a Computer Science undergraduate at JSSATE Noida, passionate about building 
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redux-764ABC?style=flat&logo=redux&logoColor=white" />
 </p>
 
 ### Backend
@@ -51,7 +49,16 @@ I'm a Computer Science undergraduate at JSSATE Noida, passionate about building 
   <img src="https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white" />
   <img src="https://img.shields.io/badge/REST_APIs-009688?style=flat&logo=fastapi&logoColor=white" />
   <img src="https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white" />
-  <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat&logo=socketdotio&logoColor=white" />
+</p>
+
+### Databases & ORM
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white" />
+  <img src="https://img.shields.io/badge/Mongoose-880000?style=flat&logo=mongoose&logoColor=white" />
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white" />
 </p>
 
 ### AI & APIs
@@ -62,16 +69,6 @@ I'm a Computer Science undergraduate at JSSATE Noida, passionate about building 
   <img src="https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white" />
 </p>
 
-### Databases & ORM
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white" />
-  <img src="https://img.shields.io/badge/Mongoose-880000?style=flat&logo=mongoose&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white" />
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white" />
-</p>
 
 ### Tools & Platforms
 <p>
@@ -80,16 +77,36 @@ I'm a Computer Science undergraduate at JSSATE Noida, passionate about building 
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white" />
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white" />
   <img src="https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat&logo=cloudinary&logoColor=white" />
 </p>
 
 ## 🚀 Featured Projects
 
-* **SpendWise** – Full-stack expense tracking platform.
-* **Nivaran** – AI-powered solution selected for SIH 2026.
-* **Certified Pro** – Certificate generation and verification platform.
+💸 SpendWise
 
+A full-stack expense tracking platform to manage expenses, budgets and financial activity.
+
+React, Tailwind CSS, Node.js, Express.js and MongoDB.
+
+Authentication, expense management and budget tracking.
+
+Live Demo
+
+🛡️ Nivaran
+
+An AI-powered solution developed for Smart India Hackathon 2026.
+
+Selected in the internal SIH selection process.
+
+Backend development and AI-powered image validation.
+
+🎓 Certified Pro
+
+A certificate generation and verification platform developed for GDG JSSATE Noida.
+
+Automated certificate generation.
+
+Attendance-based eligibility and certificate verification.
 ## 📊 GitHub Stats
 
 <p align="center">
